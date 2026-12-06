@@ -1,0 +1,33 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "spdx-doc-check"
+version = "0.1.0"
+description = "Offline checker for synthetic SPDX 2.3.1 JSON SBOM files with optional CISA 2026 field presence reporting."
+readme = "README.md"
+requires-python = ">=3.12"
+license = {text = "MIT"}
+keywords = ["spdx", "sbom", "cisa", "supply-chain", "security", "validation", "cli", "offline"]
+classifiers = [
+  "Development Status :: 4 - Beta",
+  "Environment :: Console",
+  "Intended Audience :: Developers",
+  "Programming Language :: Python :: 3",
+  "Programming Language :: Python :: 3.12",
+  "Programming Language :: Python :: 3.13",
+  "Topic :: Software Development :: Quality Assurance",
+]
+dependencies = []
+
+[project.scripts]
+spdx-doc-check = "spdx_doc_check.__main__:main"
+
+[project.urls]
+Homepage = "https://github.com/bde-labs/spdx-doc-check"
+Repository = "https://github.com/bde-labs/spdx-doc-check"
+Issues = "https://github.com/bde-labs/spdx-doc-check/issues"
+
+[tool.setuptools.packages.find]
+include = ["spdx_doc_check*"]
