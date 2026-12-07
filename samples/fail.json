@@ -1,0 +1,106 @@
+{
+  "spdxVersion": "SPDX-9.9",
+  "dataLicense": "MIT",
+  "SPDXID": "SPDXRef-OTHER",
+  "name": "fail",
+  "documentNamespace": "not a uri#frag",
+  "creationInfo": {
+    "created": "2026-11-28T12:00:00.1Z",
+    "creators": [
+      "nobody"
+    ]
+  },
+  "packages": [
+    {
+      "SPDXID": "SPDXRef-a",
+      "name": "a",
+      "downloadLocation": "not a url",
+      "filesAnalyzed": false,
+      "packageVerificationCode": {
+        "packageVerificationCodeValue": "ABC"
+      },
+      "licenseConcluded": "MIT AND",
+      "checksums": [
+        {
+          "algorithm": "SHA1",
+          "checksumValue": "ABCDEF"
+        },
+        {
+          "algorithm": "SHA256",
+          "checksumValue": "xyz"
+        }
+      ]
+    },
+    {
+      "SPDXID": "SPDXRef-a",
+      "name": "b"
+    },
+    {
+      "SPDXID": "SPDXRef-a_b",
+      "name": "c",
+      "downloadLocation": "NONE"
+    },
+    {
+      "SPDXID": "SPDXRef-verification",
+      "name": "verification",
+      "downloadLocation": "NONE",
+      "hasFiles": [
+        "SPDXRef-file-a",
+        "SPDXRef-file-b",
+        "SPDXRef-file-c"
+      ],
+      "packageVerificationCode": {
+        "packageVerificationCodeValue": "4e17d6915134d44ab47d1904eafb8c161edbcc06"
+      }
+    }
+  ],
+  "files": [
+    {
+      "SPDXID": "SPDXRef-f",
+      "fileName": "f",
+      "checksums": [
+        {
+          "algorithm": "MD5",
+          "checksumValue": "ab"
+        }
+      ]
+    },
+    {
+      "SPDXID": "SPDXRef-file-a",
+      "fileName": "./a.txt",
+      "checksums": [
+        {
+          "algorithm": "SHA1",
+          "checksumValue": "d046cd9b7ffb7661e449683313d41f6fc33e3130"
+        }
+      ]
+    },
+    {
+      "SPDXID": "SPDXRef-file-b",
+      "fileName": "./b.txt",
+      "checksums": [
+        {
+          "algorithm": "SHA1",
+          "checksumValue": "bb596efe9e3023a502013767a0559a94a5eea4bc"
+        }
+      ]
+    },
+    {
+      "SPDXID": "SPDXRef-file-c",
+      "fileName": "./c.txt",
+      "checksums": [
+        {
+          "algorithm": "SHA1",
+          "checksumValue": "d6ed21679f692a68a2202cb9a2ff1e861f97fc63"
+        }
+      ]
+    }
+  ],
+  "relationships": [
+    {
+      "spdxElementId": "SPDXRef-missing",
+      "relationshipType": "LIKES",
+      "relatedSpdxElement": "SPDXRef-f"
+    }
+  ]
+}
